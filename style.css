@@ -1,0 +1,117 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    position: relative;
+    margin-bottom: 10px;
+    height: 700px;
+}
+
+header img,
+header h1 {
+    position: absolute;
+}
+
+header img {
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+}
+
+header h1 {
+    z-index: 2;
+    left: 25%;
+    width: 50%;
+    margin: 85px auto;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 5px;
+    font-size: 42px;
+    font-family: "Moo Lah Lah", sans-serif;
+    color: rgb(13, 104, 69);
+}
+
+nav {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: rgb(13, 104, 69);
+    z-index: 3;
+    padding: 20px;
+    text-align: center;
+    font-family: "Poiret One", sans-serif;
+}
+
+nav a {
+    margin: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+.purpose {
+    margin: 40px auto;
+    width: 65%;
+}
+
+.purpose h2 {
+    text-align: center;
+    font-family: "Poiret One", sans-serif;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+
+.purpose p {
+    font-family: "Poiret One", sans-serif;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+footer {
+    background-color: rgb(13, 104, 69);
+    padding: 80px;
+    text-align: center;
+    color: lightgray;
+}
+
+.back-to-top {
+    background-color: white;
+    width: 100px;
+    margin: 10px auto;
+    padding: 12px;
+    font-family: "Poiret One", sans-serif;
+}
+
+.back-to-top a {
+    color:rgb(13, 104, 69);
+    text-decoration: none;
+}
+
+footer p {
+    font-family: "Poiret One", sans-serif;
+    font-size: small;
+}
+
+.blog-cards .blog-cards-article article img {
+    width: 100%;
+    height: 65%;
+}
+
+.blog-cards-article {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px;
+    margin-bottom: 40px;
+    padding-left: 15px;
+    padding-right:15px;
+}
+
+.blog-cards-article article {
+    flex: 0 0 350px;
+    font-family: "Twinkle Star", cursive;
+
+}
